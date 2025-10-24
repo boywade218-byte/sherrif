@@ -1,0 +1,51 @@
+/* general reset */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    line-height: 1.7;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header{
+    background-color: #af94ee;
+    padding: 0 20px;
+}
+.header-cont{
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.logo a{
+    font-size: 1.3em;
+    color: black;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: none;
+}
+nav{
+    display: flex;
+}
+
+.nav-link{
+    display: flex;
+    list-style: none;   
+}
+
+.nav-link li{
+    margin-left: 20px;
+}
+.nav-link li a{
+    color: black;
+    padding: 10px 5px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.nav-link li a:hover{
+    color: blue;
+}

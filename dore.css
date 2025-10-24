@@ -1,0 +1,122 @@
+/* General reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    line-height: 1.7;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: azure;
+}
+
+header {
+    padding: 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    color: darkcyan;
+    font-size: 1.4em;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.tior {
+    display: flex;
+    list-style: none;
+}
+
+.tior li {
+    margin-left: 20px;
+}
+
+.tior li a {
+    text-decoration: none;
+    padding: 40px 30px;
+    color: cadetblue;
+}
+.side{
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 20px auto;
+    padding: 20px 0;
+}
+
+.pro {
+    flex: 2;
+    padding-left: 20px;
+}
+
+nav {
+    display: flex;
+}
+
+.menu {
+    display: grid;
+    list-style: none;
+    align-items: center;
+    margin-left: 10px;
+    width: 350px;
+    background-color: rgb(153, 141, 125);
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.menu li {
+    gap: 20px;
+}
+
+.menu li a {
+    color: antiquewhite;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.menu li a:hover {
+    background-color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.per{
+    display: flex;
+    grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.pre{
+    background-color: beige;
+    padding: 20px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+.pre img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.pere{
+    display: flex;
+    grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+    gap: 20px;   
+}
+.pe{
+    background-color: beige;
+    padding: 20px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+}
+.pe img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
